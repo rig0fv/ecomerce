@@ -1,0 +1,116 @@
+:root{
+  /* Paleta nueva (de la imagen): tonos grises */
+  --tone-lightest: #D9D9D9; /* imagen #D9D9D9 */
+  --tone-light: #A6A5A4;    /* imagen #A6A5A4 */
+  --tone-mid: #595959;      /* imagen #595959 */
+  --tone-dark: #262626;     /* imagen #262626 */
+  --tone-black: #0D0D0D;    /* imagen #0D0D0D */
+  --muted-text: rgba(0,0,0,0.75);
+}
+
+/* Tipografía global */
+body{ font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+
+/* Estilo mínimo: sólo ajuste del icono del toggler para visibilidad */
+.navbar-toggler { border: none; }
+/* Cursor pointer sólo al pasar sobre la imagen de cada card */
+.card .card-img-top { cursor: pointer; }
+
+/* Estilos modernos para las cards */
+.card{
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+.card .card-img-top{
+  height: 260px;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.card:hover .card-img-top{ transform: scale(1.03); }
+.card .card-body{ padding: 1rem; }
+.card-title{ color: var(--tone-black); font-weight:700; }
+.card-text{ color: rgba(0,0,0,0.66); }
+.card-footer{ background: transparent; border-top:0; padding: 0.9rem 1rem; }
+.card-footer .fw-bold{ font-size:1.05rem; color: var(--tone-black); }
+
+/* Mejor disposición de botones en móvil */
+@media (max-width: 576px){
+  .card-footer .d-flex{ flex-direction: column; gap: .5rem; align-items: stretch; }
+  .card-footer .d-flex > div{ width:100%; display:flex; gap:.5rem; }
+  .card-footer .d-flex .btn{ flex:1; }
+}
+
+/* Aplicar paleta */
+.site-navbar { background-color: var(--tone-black) !important; }
+.site-navbar .navbar-brand { color: var(--tone-lightest); font-weight:700; }
+.site-navbar .nav-link { color: rgba(255,255,255,0.95); }
+.site-navbar .nav-link:hover { color: var(--tone-light); }
+
+.site-header { background-color: var(--tone-mid); color: var(--tone-lightest); }
+
+.btn-primary { background-color: var(--tone-dark); border-color: var(--tone-dark); }
+.btn-primary:hover, .btn-primary:focus { background-color: var(--tone-black); border-color: var(--tone-black); }
+
+.btn-outline-primary { color: var(--tone-mid); border-color: var(--tone-mid); }
+.btn-outline-primary:hover { background-color: var(--tone-mid); color: var(--tone-lightest); }
+
+.btn-outline-secondary { color: var(--tone-light); border-color: var(--tone-light); }
+.btn-outline-secondary:hover { background-color: var(--tone-light); color: #fff; }
+
+.site-footer { background-color: var(--tone-lightest); color: var(--tone-dark); }
+.site-footer a { color: var(--tone-dark); }
+
+/* Imagen destacada en header */
+.header-featured-img { max-height: 260px; }
+
+.site-header{
+  background-image: url(../img/fondo.jpg);
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 600px;
+}
+
+/* Centrar contenido del header */
+.site-header .container { height:100%; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.site-header .row { width:100%; justify-content:center; align-items:center; }
+.header-featured-img { margin-left:auto; margin-right:auto; display:block; }
+
+/* Tamaño de logos */
+.site-navbar .navbar-brand img { height: 36px; width: auto; display:block; }
+.site-footer img { max-height: 48px; width: auto; }
+
+/* Skip link visible on focus */
+.visually-hidden-focusable{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.visually-hidden-focusable:focus, .visually-hidden-focusable:active{position:static;width:auto;height:auto;left:auto;top:auto;overflow:visible;z-index:9999;padding:.5rem 1rem;background:#000;color:#fff;border-radius:.25rem}
+
+/* Focus visible for keyboard users */
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--tone-light);outline-offset:3px}
+.btn:focus-visible, .nav-link:focus-visible, .form-control:focus-visible, a:focus-visible{outline:3px solid rgba(165,165,164,0.25);outline-offset:3px}
+
+/* Larger tap targets */
+.btn{padding:.5rem .75rem}
+.btn-sm{padding:.45rem .6rem}
+
+/* Inputs focus */
+.form-control:focus{box-shadow:0 0 0 .2rem rgba(165,165,164,0.25);border-color:var(--tone-light)}
+
+/* Reduce motion preference */
+@media (prefers-reduced-motion: reduce){
+  .card, .card .card-img-top { transition: none !important; }
+}
+
+/* Readability */
+body{line-height:1.5;font-size:16px}
+h1,h2,h3,h4{line-height:1.2}
+
+/* High-contrast link focus */
+a:focus-visible{box-shadow:0 0 0 3px rgba(0,0,0,0.12)}

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detalle de producto — Chaqueta Urbana</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="./assets/css/styles.css" rel="stylesheet">
+</head>
+
+<body class="bg-white text-dark">
+  <nav class="navbar navbar-expand-lg navbar-dark site-navbar shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="./index.html">
+        <img src="./assets/img/logo.png" alt="">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="/producto.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        <form class="d-flex" role="search" aria-label="Formulario de búsqueda">
+          <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar en MiTienda">
+          <button class="btn btn-outline-primary" type="submit" aria-label="Buscar en MiTienda">Buscar</button>
+        </form>
+        <div class="ms-3">
+          <a href="carrito.html" class="btn btn-outline-light" aria-label="Ver carrito">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="visually-hidden">Carrito</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="row">
+            <div class="col-12 mb-3">
+              <div class="ratio ratio-4x3 bg-light rounded shadow-sm overflow-hidden">
+                <img id="mainImage" src="./assets/img/chaqueta.jpg" class="w-100 h-100 object-fit-cover"
+                  alt="Chaqueta Urbana">
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="d-flex gap-2 flex-wrap">
+                <button class="thumb btn p-0 border rounded" data-src="./assets/img/chaqueta.jpg" aria-label="Imagen 1">
+                  <img src="./assets/img/chaqueta.jpg" width="80" height="80" class="rounded" alt="thumb">
+                </button>
+                <button class="thumb btn p-0 border rounded" data-src="./assets/img/vestido.jpg" aria-label="Imagen 2">
+                  <img src="./assets/img/vestido.jpg" width="80" height="80" class="rounded" alt="thumb">
+                </button>
+                <button class="thumb btn p-0 border rounded" data-src="./assets/img/zapatilla-deportiva.jpg"
+                  aria-label="Imagen 3">
+                  <img src="./assets/img/zapatilla-deportiva.jpg" width="80" height="80" class="rounded" alt="thumb">
+                </button>
+                <button class="thumb btn p-0 border rounded" data-src="./assets/img/camiseta-clasica.jpg"
+                  aria-label="Imagen 4">
+                  <img src="./assets/img/camiseta-clasica.jpg" width="80" height="80" class="rounded" alt="thumb">
+                </button>
+                <button class="thumb btn p-0 border rounded" data-src="./assets/img/jeans-slim.jpg"
+                  aria-label="Imagen 5">
+                  <img src="./assets/img/jeans-slim.jpg" width="80" height="80" class="rounded" alt="thumb">
+                </button>
+                <button class="thumb btn p-0 border rounded" data-src="./assets/img/sueter-casual.jpg"
+                  aria-label="Imagen 6">
+                  <img src="./assets/img/sueter-casual.jpg" width="80" height="80" class="rounded" alt="thumb">
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h1 class="fw-bold">Chaqueta Urbana</h1>
+          <div class="d-flex align-items-center mb-2">
+            <div class="me-3">
+              <span class="badge bg-success">Nuevo</span>
+            </div>
+            <div class="me-3 text-warning">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <div class="text-muted">(128 reseñas)</div>
+          </div>
+
+          <p class="lead text-muted">Chaqueta ligera de corte urbano pensada para tu día a día: cómoda, con estilo y
+            lista para la ciudad. Su tejido resistente al viento y el forro suave la hacen perfecta tanto para rutas
+            diarias como para salidas nocturnas con amigos. Trae bolsillos profundos y cierre de calidad para que
+            guardes lo esencial sin perder el flow.</p>
+
+          <div class="mb-3">
+            <h3 class="text-primary fw-bold mb-0">$89.990 <small
+                class="text-muted fw-normal text-decoration-line-through ms-2">$99.990</small></h3>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label d-block">Color</label>
+            <div class="d-flex gap-2 mb-2">
+              <button class="btn btn-outline-secondary rounded-circle"
+                style="width:36px;height:36px;background:#000"></button>
+              <button class="btn btn-outline-secondary rounded-circle"
+                style="width:36px;height:36px;background:#6c757d"></button>
+              <button class="btn btn-outline-secondary rounded-circle"
+                style="width:36px;height:36px;background:#0d6efd"></button>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label d-block">Talla</label>
+            <div class="btn-group" role="group" aria-label="Tallas">
+              <input type="radio" class="btn-check" name="size" id="sizeXS" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="sizeXS">XS</label>
+              <input type="radio" class="btn-check" name="size" id="sizeS" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="sizeS">S</label>
+              <input type="radio" class="btn-check" name="size" id="sizeM" autocomplete="off" checked>
+              <label class="btn btn-outline-secondary" for="sizeM">M</label>
+              <input type="radio" class="btn-check" name="size" id="sizeL" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="sizeL">L</label>
+              <input type="radio" class="btn-check" name="size" id="sizeXL" autocomplete="off">
+              <label class="btn btn-outline-secondary" for="sizeXL">XL</label>
+            </div>
+          </div>
+
+          <div class="d-flex gap-2 mb-3">
+            <button class="btn btn-primary btn-lg">Añadir al carrito</button>
+            <button class="btn btn-outline-primary btn-lg">Comprar ahora</button>
+          </div>
+
+          <div class="mb-3 small text-muted">Envío: 2-4 días hábiles · Devoluciones gratis dentro de 30 días.</div>
+
+          <div class="border rounded p-3 bg-white">
+            <h6 class="mb-2">Especificaciones</h6>
+            <ul class="mb-0 small">
+              <li>Tejido resistente al viento</li>
+              <li>Forro interior suave</li>
+              <li>Bolsillos profundos con cierre</li>
+              <li>Corte urbano versátil</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-5">
+
+      <section>
+        <h4 class="mb-3">On the Streets</h4>
+        <div class="row g-3 mb-4">
+          <div class="col-md-6">
+            <img src="./assets/img/chaqueta.jpg" class="img-fluid rounded" alt="street">
+          </div>
+          <div class="col-md-6">
+            <div class="row g-3">
+              <div class="col-6"><img src="./assets/img/vestido.jpg" class="img-fluid rounded" alt="street"></div>
+              <div class="col-6"><img src="./assets/img/zapatilla-deportiva.jpg" class="img-fluid rounded" alt="street">
+              </div>
+              <div class="col-6"><img src="./assets/img/camiseta-clasica.jpg" class="img-fluid rounded" alt="street">
+              </div>
+              <div class="col-6"><img src="./assets/img/jeans-slim.jpg" class="img-fluid rounded" alt="street"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h4 class="mb-3">Complete the Look</h4>
+        <div class="row row-cols-2 row-cols-md-4 g-3">
+          <div class="col">
+            <div class="card">
+              <img src="./assets/img/jeans-slim.jpg" class="card-img-top" alt="look">
+              <div class="card-body py-2">
+                <p class="mb-0 small">Jeans Slim<br><strong>$49.990</strong></p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <img src="./assets/img/zapatilla-deportiva.jpg" class="card-img-top" alt="look">
+              <div class="card-body py-2">
+                <p class="mb-0 small">Zapatillas<br><strong>$74.990</strong></p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <img src="./assets/img/camiseta-clasica.jpg" class="card-img-top" alt="look">
+              <div class="card-body py-2">
+                <p class="mb-0 small">Camiseta<br><strong>$19.990</strong></p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <img src="./assets/img/sueter-casual.jpg" class="card-img-top" alt="look">
+              <div class="card-body py-2">
+                <p class="mb-0 small">Suéter<br><strong>$39.990</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="my-5">
+
+    </div>
+  </main>
+
+  <!-- Footer (copiado de index.html) -->
+  <footer class="site-footer py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <img src="./assets/img/logo.png" alt="Logo empresa" class="img-fluid mb-2">
+          <p class="mb-1 fw-bold">BRAVA S.A.</p>
+          <a href="https://example.com" target="_blank" rel="noopener">Visitar sitio de la empresa</a>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Newsletter</h5>
+          <p>Suscríbete para recibir novedades y ofertas.</p>
+          <form>
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="tu@email.com" aria-label="Email">
+              <button class="btn btn-primary" type="button">Suscribirse</button>
+            </div>
+          </form>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Contacto</h5>
+          <p class="mb-1">Email: contacto@braba.com</p>
+          <p class="mb-0">Tel: +34 600 000 000</p>
+          <div class="mt-3">
+            <a href="#" class="text-dark me-2"><i class="fab fa-facebook fa-lg"></i></a>
+            <a href="#" class="text-dark me-2"><i class="fab fa-instagram fa-lg"></i></a>
+            <a href="#" class="text-dark"><i class="fab fa-twitter fa-lg"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 small text-muted">© 2026 BRAVA. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Mini gallery: cambia la imagen principal al hacer click en las miniaturas
+    document.querySelectorAll('.thumb').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var src = this.getAttribute('data-src');
+        var main = document.getElementById('mainImage');
+        main.src = src;
+      });
+    });
+  </script>
+</body>
+
+</html>

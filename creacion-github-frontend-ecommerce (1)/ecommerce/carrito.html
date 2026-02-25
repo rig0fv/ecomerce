@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Carrito — MiTienda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="./assets/css/styles.css" rel="stylesheet">
+  </head>
+  <body class="bg-white text-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <img src="./assets/img/logo.png" alt="" height="30">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavCart" aria-controls="mainNavCart" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavCart">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="producto.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="carrito.html">Carrito</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="py-5">
+      <div class="container">
+        <h1 class="mb-4">Tu carrito</h1>
+
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="list-group mb-3">
+              <div class="list-group-item">
+                <div class="d-flex gap-3 align-items-center">
+                  <img src="./assets/img/chaqueta.jpg" alt="Chaqueta" width="96" class="rounded">
+                  <div class="flex-grow-1">
+                    <h6 class="mb-1">Chaqueta Urbana</h6>
+                    <div class="small text-muted">Talla M · Negro</div>
+                  </div>
+                  <div class="text-end">
+                    <div class="fw-bold">$89.990</div>
+                    <div class="small text-muted">Cantidad: 1</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="list-group-item">
+                <div class="d-flex gap-3 align-items-center">
+                  <img src="./assets/img/jeans-slim.jpg" alt="Jeans" width="96" class="rounded">
+                  <div class="flex-grow-1">
+                    <h6 class="mb-1">Jeans Slim</h6>
+                    <div class="small text-muted">Talla 32 · Azul</div>
+                  </div>
+                  <div class="text-end">
+                    <div class="fw-bold">$49.990</div>
+                    <div class="small text-muted">Cantidad: 1</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="producto.html" class="btn btn-link">← Seguir comprando</a>
+          </div>
+
+          <aside class="col-lg-4">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Resumen</h5>
+                <dl class="row">
+                  <dt class="col-6">Subtotal</dt>
+                  <dd class="col-6 text-end">$139.980</dd>
+                  <dt class="col-6">Envío</dt>
+                  <dd class="col-6 text-end">$3.990</dd>
+                  <dt class="col-6">Total</dt>
+                  <dd class="col-6 text-end fw-bold">$143.970</dd>
+                </dl>
+                <button class="btn btn-primary w-100">Ir a pagar</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <img src="./assets/img/logo.png" alt="Logo empresa" class="img-fluid mb-2">
+            <p class="mb-1 fw-bold">BRAVA S.A.</p>
+            <a href="https://example.com" target="_blank" rel="noopener">Visitar sitio de la empresa</a>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Newsletter</h5>
+            <p>Suscríbete para recibir novedades y ofertas.</p>
+            <form>
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="tu@email.com" aria-label="Email">
+                <button class="btn btn-primary" type="button">Suscribirse</button>
+              </div>
+            </form>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Contacto</h5>
+            <p class="mb-1">Email: contacto@braba.com</p>
+            <p class="mb-0">Tel: +34 600 000 000</p>
+            <div class="mt-3">
+              <a href="#" class="text-dark me-2"><i class="fab fa-facebook fa-lg"></i></a>
+              <a href="#" class="text-dark me-2"><i class="fab fa-instagram fa-lg"></i></a>
+              <a href="#" class="text-dark"><i class="fab fa-twitter fa-lg"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4 small text-muted">© 2026 BRAVA. Todos los derechos reservados.</div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
